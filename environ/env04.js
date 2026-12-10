@@ -1,7 +1,7 @@
 function changeVibe(vibe) {
     if (vibe == "calm") {
         $("#house-status").html("Status: Peaceful Backyard Morning");
-        $("#environment-output").html("<p>The ducks landed in the pool! Tony is relaxed in his bathrobe with some orange juice (with some pulp).</p>");
+        $("#environment-output").html("<p>The ducks landed in the pool! Tony is relaxed in his bathrobe with some orange juice.</p>");
         $("#environment-output").css("background-color", "#e0f7fa");
         $("#environment-output").css("color", "#006064");
         $("#environment-output").show();
@@ -15,10 +15,12 @@ function changeVibe(vibe) {
     }
 }
 
+// Button 1 passes "calm" into the function
 $("#btn-calm").click(function () {
     changeVibe("calm");
 });
 
+// Button 2 passes "stressed" into the function
 $("#btn-stressed").click(function () {
     changeVibe("stressed");
 });
