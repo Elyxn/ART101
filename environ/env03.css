@@ -21,13 +21,9 @@ img {
     width: 150px;
 }
 
-#environment-output {
-    margin: 20px auto;
-    padding: 16px;
-    max-width: 450px;
-    background-color: #ffffff;
-    color: #05b9fa; 
-    border: 2px solid #2b5876;
-    border-radius: 8px;
-    min-height: 50px;
+#environment-output,
+#environment-output p {
+    color: #05b9fa;
+    font-family: sans-serif;
+    font-size: 18px;
 }
