@@ -1,3 +1,23 @@
+let clickCount = 0;
+let houseLocation = "North Caldwell, New Jersey";
+
+// Array
+let fridgeItems = [
+    "an unlimited stash of gabagool",
+    "fresh mozzarella",
+    "a carton of orange juice (with some pulp)",
+    "leftover baked ziti"
+];
+
+// Object
+let mainResident = {
+    name: "Tony Soprano",
+    mood: "hungry",
+    ducksInPool: 4,
+    isHome: true
+};
+
+// Button 1: Show variable + click count
 $("#btn-house").click(function () {
     clickCount = clickCount + 1;
     let text = "<p><strong>Location:</strong> " + houseLocation + "</p>";

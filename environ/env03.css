@@ -2,11 +2,13 @@ body {
     background-image: url("tonyhouse.jpg");
     background-size: cover;
     width: 100%;
-    
 }
 
-h1 {color: #b52f32;
-    font-family: sans-serif;}
+h1 {
+    color: #b52f32;
+    font-family: sans-serif;
+}
+
 h2 {
     color: #3621ee;
     font-family: sans-serif;
@@ -21,6 +23,25 @@ img {
     width: 150px;
 }
 
+.button-row {
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 16px;
+    margin: 5px;
+    font-size: 16px;
+    background-color: #2b5876;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4e4376;
+}
+
 #environment-output {
     display: none;
     margin: 20px auto;
@@ -30,5 +51,9 @@ img {
     color: #05b9fa;
     border: 2px solid #2b5876;
     border-radius: 8px;
+}
 
+#environment-output p {
+    color: #05b9fa;
+    font-family: sans-serif;
 }
