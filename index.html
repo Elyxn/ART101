@@ -1,157 +1,56 @@
-<!DOCTYPE html>
+
+           <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ART101 Portfolio</title>
+    <title>My ART101 Site</title>
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            color: #f8fafc;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 40px 20px;
-        }
-
-        .container {
-            max-width: 640px;
-            width: 100%;
-            background: rgba(30, 41, 59, 0.85);
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            border-radius: 16px;
+            background-color: #f4f4f9;
+            font-family: Arial, sans-serif;
+            text-align: center;
             padding: 40px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-        }
-
-        header {
-            margin-bottom: 32px;
-            border-bottom: 1px solid rgba(148, 163, 184, 0.2);
-            padding-bottom: 20px;
-        }
-
-        .tag {
-            display: inline-block;
-            background: #38bdf8;
-            color: #0f172a;
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            padding: 4px 10px;
-            border-radius: 999px;
-            margin-bottom: 12px;
         }
 
         h1 {
-            font-size: 2rem;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            margin-bottom: 8px;
-        }
-
-        .subtitle {
-            color: #94a3b8;
-            font-size: 1rem;
-        }
-
-        section {
-            margin-bottom: 28px;
-        }
-
-        section:last-child {
-            margin-bottom: 0;
+            color: #222222;
         }
 
         h2 {
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: #94a3b8;
-            margin-bottom: 12px;
+            color: #555555;
+            margin-top: 30px;
         }
 
-        ul {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        a.card-link {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+        .nav-button {
+            display: block;
+            width: 260px;
+            margin: 12px auto;
+            padding: 14px;
+            background-color: #2b5876;
+            color: white;
             text-decoration: none;
-            color: #f8fafc;
-            background: rgba(15, 23, 42, 0.6);
-            border: 1px solid rgba(148, 163, 184, 0.15);
-            padding: 16px 20px;
-            border-radius: 10px;
-            font-weight: 500;
-            transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+            font-size: 16px;
+            border-radius: 8px;
         }
 
-        a.card-link:hover {
-            transform: translateY(-2px);
-            border-color: #38bdf8;
-            background: rgba(56, 189, 248, 0.1);
-        }
-
-        .arrow {
-            color: #38bdf8;
-            font-weight: bold;
+        .nav-button:hover {
+            background-color: #4e4376;
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
-        <header>
-            <span class="tag">ART 101</span>
-            <h1>Creative Coding Portfolio</h1>
-            <p class="subtitle">Exercises, interactive environments, and JavaScript experiments.</p>
-        </header>
+    <h1>My ART101 Website</h1>
+    <p>Welcome to my class portfolio!</p>
 
-        <section>
-            <h2>Exercises</h2>
-            <ul>
-                <li>
-                    <a class="card-link" href="exercises/lab04.html">
-                        <span>Lab 4: Data Button</span>
-                        <span class="arrow">→</span>
-                    </a>
-                </li>
-            </ul>
-        </section>
+    <h2>Exercises</h2>
+    <a class="nav-button" href="exercises/lab04.html">Lab 4: Data Button</a>
 
-        <section>
-            <h2>Environments</h2>
-            <ul>
-                <li>
-                    <a class="card-link" href="environ/env01.html">
-                        <span>Environment 01: Tony Soprano's House</span>
-                        <span class="arrow">→</span>
-                    </a>
-                </li>
-                <li>
-                    <a class="card-link" href="environ/env03.html">
-                        <span>Environment 03: Interactive Data Layer</span>
-                        <span class="arrow">→</span>
-                    </a>
-                </li>
-            </ul>
-        </section>
-    </div>
+    <h2>Environments</h2>
+    <a class="nav-button" href="environ/env01.html">Environment 01: Tony Soprano</a>
+    <a class="nav-button" href="environ/env03.html">Environment 03: Data Layer</a>
 </body>
 
 </html>
