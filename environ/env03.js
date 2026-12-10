@@ -1,38 +1,43 @@
-// env03.js
-let interactionCount = 0;
-let envName = "The Neon Greenhouse";
+let clickCount = 0;
+let houseLocation = "North Caldwell, New Jersey";
 
-let discoveries = [
-    "Bioluminescent moss humming at 60Hz",
-    "A cracked glass ceiling dripping warm rain",
-    "An abandoned cassette player looping static",
-    "Vines growing around an old CRT monitor"
+// Array
+let fridgeItems = [
+    "an unlimited stash of gabagool",
+    "fresh mozzarella",
+    "a carton of orange juice (with some pulp)",
+    "leftover baked ziti"
 ];
 
-let guardian = {
-    name: "Spore-09",
-    role: "botanical caretaker",
-    energyLevel: 84,
-    isAwake: true
+// Object
+let mainResident = {
+    name: "Tony Soprano",
+    mood: "hungry",
+    ducksInPool: 4,
+    isHome: true
 };
 
-// Button 1: Reveal Environment Title
-$("#btn-title").click(function () {
-    interactionCount = interactionCount + 1;
-    $("#environment-output").html("<h2>Location: " + envName + "</h2>");
+// Button 1: Show variable + click count
+$("#btn-house").click(function () {
+    clickCount = clickCount + 1;
+    let text = "<p><strong>Location:</strong> " + houseLocation + "</p>";
+    text = text + "<p>Total house inspections: " + clickCount + "</p>";
+    $("#environment-output").html(text);
 });
 
-// Button 2: Cycle through the array on each click
-$("#btn-scan").click(function () {
-    interactionCount = interactionCount + 1;
-    let index = (interactionCount - 1) % discoveries.length; // Loops cleanly without hitting 'undefined'
-    $("#environment-output").html("<p><strong>Sensor Reading:</strong> " + discoveries[index] + "</p>");
+// Button 2: Reveal items from the array one by one
+$("#btn-fridge").click(function () {
+    clickCount = clickCount + 1;
+    let index = (clickCount - 1) % fridgeItems.length;
+    let text = "<p>You opened the fridge and found: <strong>" + fridgeItems[index] + "</strong>.</p>";
+    $("#environment-output").html(text);
 });
 
-// Button 3: Reveal Object Properties
-$("#btn-guardian").click(function () {
-    interactionCount = interactionCount + 1;
-    let bio = "<p><strong>Entity:</strong> " + guardian.name + " (" + guardian.role + ")</p>";
-    bio = bio + "<p><strong>Battery:</strong> " + guardian.energyLevel + "%</p>";
-    $("#environment-output").html(bio);
+// Button 3: Show properties from the object
+$("#btn-tony").click(function () {
+    clickCount = clickCount + 1;
+    let text = "<p><strong>Resident:</strong> " + mainResident.name + "</p>";
+    text = text + "<p><strong>Current Mood:</strong> " + mainResident.mood + "</p>";
+    text = text + "<p><strong>Ducks in the pool:</strong> " + mainResident.ducksInPool + "</p>";
+    $("#environment-output").html(text);
 });
