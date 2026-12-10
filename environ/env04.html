@@ -7,7 +7,6 @@
     <title>Environment 04: Tuning Tony's House</title>
     <link href="env04.css" rel="stylesheet" type="text/css">
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="env04.js" defer></script>
 </head>
 
 <body>
@@ -24,6 +23,33 @@
     <div id="environment-output"></div>
 
     <p><a href="env03.html">Back to Environment 03</a> | <a href="../index.html">Back to Homepage</a></p>
+
+    <script>
+        function changeVibe(vibe) {
+            if (vibe == "calm") {
+                $("#house-status").html("Status: Peaceful Backyard Morning");
+                $("#environment-output").html("<p>The ducks landed in the pool! Tony is relaxed in his bathrobe with some orange juice.</p>");
+                $("#environment-output").css("background-color", "#e0f7fa");
+                $("#environment-output").css("color", "#006064");
+                $("#environment-output").show();
+            }
+            else {
+                $("#house-status").html("Status: Kitchen Emergency!");
+                $("#environment-output").html("<p>The fridge is completely out of gabagool! Tony is slamming the refrigerator door.</p>");
+                $("#environment-output").css("background-color", "#ffebee");
+                $("#environment-output").css("color", "#b71c1c");
+                $("#environment-output").show();
+            }
+        }
+
+        $("#btn-calm").click(function () {
+            changeVibe("calm");
+        });
+
+        $("#btn-stressed").click(function () {
+            changeVibe("stressed");
+        });
+    </script>
 </body>
 
 </html>
