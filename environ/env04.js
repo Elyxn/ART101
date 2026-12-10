@@ -1,7 +1,7 @@
 function changeVibe(vibe) {
     if (vibe == "calm") {
         $("#house-status").html("Status: Peaceful Backyard Morning");
-        $("#environment-output").html("<p>The ducks landed in the pool! Tony is relaxed in his bathrobe with some orange (with some pulp) juice.</p>");
+        $("#environment-output").html("<p>The ducks landed in the pool! Tony is relaxed in his bathrobe with some orange juice (with some pulp).</p>");
         $("#environment-output").css("background-color", "#e0f7fa");
         $("#environment-output").css("color", "#006064");
         $("#environment-output").show();
