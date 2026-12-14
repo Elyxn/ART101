@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Environment 06: Interactive Forest</title>
+  <link rel="stylesheet" href="env06.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="env06.js" defer></script>
+</head>
+
+<body>
+
+  <h1>Interactive Environment: The Whispering Clearing</h1>
+  <p>
+    <strong>Controls:</strong> Click the Sun/Moon to change the time of day • Hover over the Bush to startle the Spirit • Double-click the Ancient Stone to reveal a secret • Press <strong>W</strong> to summon the wind.
+  </p>
+
+  <div id="environment">
+    <div id="sky-orb" title="Click to toggle Day/Night">☀️</div>
+
+    <div id="bush">🌿 Rustling Bush</div>
+    <div id="spirit">👻 Forest Spirit</div>
+
+    <div id="ancient-stone">🪨 Ancient Rune Stone</div>
+    <div id="secret-rune">"Only those who wait in the dark see the path."</div>
+
+    <div id="leaf-1" class="leaf">🍃</div>
+    <div id="leaf-2" class="leaf">🍂</div>
+  </div>
+
+  <p id="env-log">The clearing is peaceful.</p>
+
+</body>
+
+</html>
