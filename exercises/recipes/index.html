@@ -5,53 +5,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My ART101 Site</title>
-    <style>
-        body {
-            background-color: #f4f4f9;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding: 40px;
-        }
-
-        h1 {
-            color: #222222;
-        }
-
-        h2 {
-            color: #555555;
-            margin-top: 30px;
-        }
-
-        .nav-button {
-            display: block;
-            width: 260px;
-            margin: 12px auto;
-            padding: 14px;
-            background-color: #2b5876;
-            color: white;
-            text-decoration: none;
-            font-size: 16px;
-            border-radius: 8px;
-        }
-
-        .nav-button:hover {
-            background-color: #4e4376;
-        }
-    </style>
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
-    <h1>My ART101 Website</h1>
-    <p>Welcome to my class portfolio!</p>
 
-    <h2>Exercises</h2>
-    <a class="nav-button" href="exercises/lab04.html">Lab 4: Data Button</a>
+    <div id="page">
 
-    <h2>Environments</h2>
-    <a class="nav-button" href="environ/env01.html">Environment 01: Tony Soprano</a>
-    <a class="nav-button" href="environ/env03.html">Environment 03: Data Layer</a>
-    <a class="nav-button" href="exercises/lab05.html">Lab 5: Number Guessing</a>
-    <a class="nav-button" href="environ/env04.html">Environment 04: Tuning the Vibe</a>
+        <h1>My ART101 Website</h1>
+
+        <div class="top-section">
+
+            <div id="introduction">
+                <h2>Welcome!</h2>
+                <p>
+                    Welcome to my ART101 class portfolio! Here I explore HTML, CSS, JavaScript, and interactive web environments.
+                </p>
+            </div>
+
+            <div class="profile">
+                <h2>This is totally me</h2>
+                <img src="your-photo.jpg" alt="A portrait of me">
+                <p>A chosen image for my homepage.</p>
+            </div>
+
+        </div>
+
+        <div class="navigation">
+            <h2>Explore my pages</h2>
+
+            <h3>Exercises</h3>
+            <ol>
+                <li><a class="nav-button" href="exercises/lab04.html">Lab 4: Data Button</a></li>
+                <li><a class="nav-button" href="exercises/lab05.html">Lab 5: Number Guessing</a></li>
+                <li><a class="nav-button" href="exercises/lab06.html">Lab 06: Reactive Creature</a></li>
+            </ol>
+
+            <h3>Environments</h3>
+            <ol>
+                <li><a class="nav-button" href="environ/env01.html">Environment 01: Tony Soprano</a></li>
+                <li><a class="nav-button" href="environ/env02.html">Environment 02</a></li>
+                <li><a class="nav-button" href="environ/env03.html">Environment 03: Data Layer</a></li>
+                <li><a class="nav-button" href="environ/env04.html">Environment 04: Tuning the Vibe</a></li>
+                <li><a class="nav-button" href="environ/env06.html">Environment 06: Interactive Forest</a></li>
+            </ol>
+        </div>
+
+    </div>
+
 </body>
 
 </html>
