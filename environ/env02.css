@@ -1,0 +1,127 @@
+body {
+    background-color: #2e4a36;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+    color: #1e293b;
+}
+
+#scene-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #1d1184;
+    margin-top: 0;
+    text-align: center;
+}
+
+.intro-text {
+    text-align: center;
+    font-size: 110%;
+    margin-bottom: 20px;
+}
+
+/* ZONE 1: Environmental Zone (No flex here—just atmospheric elements) */
+#sky-zone {
+    background: linear-gradient(to bottom, #7dd3fc, #e0f2fe);
+    border: 2px solid #0284c7;
+    border-radius: 10px 10px 0 0;
+    padding: 20px 30px;
+    position: relative;
+    min-height: 90px;
+}
+
+#jersey-sun {
+    font-size: 46px;
+    text-align: right;
+}
+
+#cloud-left {
+    font-size: 38px;
+    margin-top: -40px;
+}
+
+#cloud-right {
+    font-size: 32px;
+    text-align: center;
+    margin-top: -25px;
+}
+
+/* ZONE 2: Main Scene Zone (Uses Flex to group character and props) */
+#backyard-zone {
+    background: linear-gradient(to bottom, #86efac 40%, #4ade80 100%);
+    border: 2px solid #15803d;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    gap: 25px;
+}
+
+.scene-item {
+    text-align: center;
+}
+
+.label {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Individual Element IDs */
+#tony {
+    width: 190px;
+    border-radius: 10px;
+    border: 3px solid #1e293b;
+}
+
+#pool-box {
+    background: #38bdf8;
+    border: 5px solid #cbd5e1;
+    border-radius: 20px;
+    padding: 20px 25px;
+    min-width: 220px;
+}
+
+#ducks {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+#pool-water {
+    color: #0c4a6e;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#gabagool-box {
+    background: #fef3c7;
+    border: 3px solid #b45309;
+    border-radius: 12px;
+    padding: 15px 20px;
+}
+
+#gabagool {
+    font-size: 48px;
+}
+
+.nav-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.nav-links a {
+    color: #1d1184;
+    font-weight: bold;
+}
